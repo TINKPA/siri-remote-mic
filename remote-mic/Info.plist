@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Embedded into the agent binary by install.sh (__TEXT,__info_plist), so macOS can name it in
+     the Microphone permission prompt. Writing to BlackHole is a Microphone permission check. -->
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>local.siri-remote-mic</string>
+<key>CFBundleName</key><string>siri-remote-mic</string>
+<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+<key>NSMicrophoneUsageDescription</key><string>siri-remote-mic plays the Siri Remote's microphone into BlackHole, and macOS treats any audio IO on BlackHole as microphone access.</string>
+</dict></plist>
